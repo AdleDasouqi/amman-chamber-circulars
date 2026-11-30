@@ -1,6 +1,18 @@
 {
   "circulars": [
     {
+      "name": "مشروع التصويت للمواصفة القياسية الاردنية 286/2026 الخاصة بالمياه - مياه الشرب",
+      "date": "29/11/2026",
+      "url": "https://acc.org.jo/news/details/417259/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%AA%D8%B5%D9%88%D9%8A%D8%AA-%D9%84%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86%D9%8A%D8%A9-286-2026-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87--%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%B4%D8%B1%D8%A8",
+      "addedBy": {
+        "username": "shoroq.alhindi@acc.org.jo",
+        "name": "شروق الهندي",
+        "role": "user",
+        "timestamp": "2026-11-30T09:50:19.671Z",
+        "addedDate": "٣٠‏/١١‏/٢٠٢٦"
+      }
+    },
+    {
       "name": "الدعوة للمشاركة في معرضي (REIDEX) و (OPES) وأسبوع عُمان للاستدامة (OSW)",
       "date": "29/11/2026",
       "url": "https://www.ammanchamber.org.jo/news/details/417258/%D8%A7%D9%84%D8%AF%D8%B9%D9%88%D8%A9-%D9%84%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D9%85%D8%B9%D8%B1%D8%B6%D9%8A-(reidex)-%D9%88-(opes)-%D9%88%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%B9%D9%8F%D9%85%D8%A7%D9%86-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-(osw)",
@@ -6721,8 +6733,8 @@
     }
   ],
   "created": "2026-01-28T07:44:15.647Z",
-  "lastUpdate": "2026-11-30T07:49:23.678Z",
+  "lastUpdate": "2026-11-30T09:50:19.674Z",
   "version": "3.0",
   "description": "نظام تعاميم غرفة تجارة عمان",
-  "lastSynced": "2026-11-30T07:49:23.678Z"
+  "lastSynced": "2026-11-30T09:50:19.674Z"
 }
