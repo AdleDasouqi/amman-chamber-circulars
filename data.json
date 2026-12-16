@@ -1,6 +1,18 @@
 {
   "circulars": [
     {
+      "name": "منتدى مكة للحلال 2027",
+      "date": "15/12/2026",
+      "url": "https://www.ammanchamber.org.jo/events/details/27253340/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D9%85%D9%83%D8%A9-%D9%84%D9%84%D8%AD%D9%84%D8%A7%D9%84-2027",
+      "addedBy": {
+        "username": "mahmoud.amerah@acc.org.jo",
+        "name": "محمود عميرة",
+        "role": "user",
+        "timestamp": "2026-12-16T05:51:33.946Z",
+        "addedDate": "١٦‏/١٢‏/٢٠٢٦"
+      }
+    },
+    {
       "name": "المخزون الاستراتيجي من المواد الغذائية و تمديد صلاحية رخص الاستيراد لبعض السلع",
       "date": "15/12/2026",
       "url": "https://www.ammanchamber.org.jo/news/details/417287/%D8%A7%D9%84%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9-%D9%88-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD%D9%8A%D8%A9-%D8%B1%D8%AE%D8%B5-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D9%84%D8%A8%D8%B9%D8%B6-%D8%A7%D9%84%D8%B3%D9%84%D8%B9",
@@ -7021,8 +7033,8 @@
     }
   ],
   "created": "2026-01-28T07:44:15.647Z",
-  "lastUpdate": "2026-12-15T09:46:19.445Z",
+  "lastUpdate": "2026-12-16T05:51:33.958Z",
   "version": "3.0",
   "description": "نظام تعاميم غرفة تجارة عمان",
-  "lastSynced": "2026-12-15T09:46:19.446Z"
+  "lastSynced": "2026-12-16T05:51:33.958Z"
 }
